@@ -1,0 +1,14 @@
+CREATE TABLE borrow (
+    id SERIAL PRIMARY KEY,
+    equipment_name VARCHAR(100) NOT NULL,
+    student_name VARCHAR(100) NOT NULL,
+    return_status VARCHAR(20) NOT NULL DEFAULT 'ยืมอยู่',
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO borrow (equipment_name, student_name, return_status, created_at) VALUES
+('ลูกฟุตบอล', 'สมชาย ใจดี', 'ยืมอยู่', '2026-12-13 08:30:00'),
+('ไม้แบดมินตัน', 'สมหญิง รักเรียน', 'คืนแล้ว', '2026-12-13 09:00:00'),
+('ลูกบาสเกตบอล', 'กิตติพงษ์ แสงทอง', 'ยืมอยู่', '2026-12-13 09:15:00'),
+('ลูกวอลเลย์บอล', 'พิมพ์ชนก สุขสบาย', 'คืนแล้ว', '2026-12-13 09:45:00'),
+('ไม้ปิงปอง', 'ธนากร มั่นคง', 'ยืมอยู่', '2026-12-13 10:05:00');
